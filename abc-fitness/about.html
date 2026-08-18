@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap" rel="stylesheet"> 
+<!--this is the reference to comfortaa font from Google Fonts-->
+   
+<link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="logo title">
+        <img src="images/logo.png" alt="ABC Fitness logo" class="logo-img">
+        ABC Fitness
+      </div>
+
+      <!--cart innerworkings-->
+      <div class="header-actions">
+        <button class="cart-button" aria-label="View cart" aria-expanded="false">
+          Cart <span class="cart-count">0</span>
+        </button>
+      </div>
+
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+      <div class="cart-panel" role="dialog" aria-label="Shopping cart">
+        <ul></ul>
+        <p class="body-strong cart-total">Total: $0.00</p>
+      </div>
+    
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="body-strong" >Home</a></li>
+          <li><a href="gallery.html" class="body-strong">Gallery</a></li>
+          <li><a href="about.html" class="body-strong"aria-current="page">About</a></li>
+          <li><a href="booking.html" class="body-strong">Booking</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <h1 class="title-large">About ABC Fitness Studio</h1>
+ 
+      <section class="booking-section" aria-labelledby="mission-heading">
+        <h2 id="mission-heading" class="title">A Holistic Approach</h2>
+        <p class="body-large">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+          tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+          veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+          commodo consequat.
+        </p>
+      </section>
+ 
+      <section class="booking-section" aria-labelledby="values-heading">
+        <h2 id="values-heading" class="title">Community First</h2>
+        <p class="body-large">
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+          dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+          proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+      </section>
+ 
+      <section class="booking-section" aria-labelledby="offer-heading">
+        <h2 id="offer-heading" class="title">What We Offer</h2>
+        <p class="body-large">
+          Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+          accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab
+          illo inventore veritatis et quasi architecto beatae vitae dicta sunt
+          explicabo.
+        </p>
+      </section>
+    </main>
+    <footer>
+
+      <div class="footer-hours">
+        <p class="body-strong">Hours of Operation</p>
+        <p class="body">Monday-Friday: 6 a.m. - 8 p.m.</p>
+        <p class="body">Saturday: 8 a.m. - 6 p.m. </p>
+        <p class="body">Sunday: Closed</p>
+      </div>
+
+      <div class="footer-contact">
+        <p class="body-strong">Contact Us</p>
+        
+          <p class="body">Phone: (555) 123-4567</p>
+          <p class="body">Email: abcfitness@abcfitness.com</p>
+          <p class="body">123 Main St, Minneapolis, MN</p>
+        
+        <form
+            class="contact-form"
+            aria-label="Contact form"
+            action="mailto:mae@abcfitness.com"
+            method="post"
+            enctype="text/plain">
+
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" name="Name" required>
+
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" name="Email" required>
+
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="Message" rows="3" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+        </div>
+      </div>
+
+      <div class="footer-subscribe">
+        <p class="body-strong">Stay Connected</p>
+        <form onsubmit="event.preventDefault(); subscribeEmail(document.getElementById('email').value);">
+          <label for="email">Email address</label>
+          <input type="email" id="email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <p class="caption">&copy; 2026 ABC Fitness Studio. All rights reserved. </p>
+
+    </footer>
+  </body>
+  <script src="nav.js"></script>
+  <script src="cart.js"></script>
+  <script src="subscribe.js"></script>  
+</html>
